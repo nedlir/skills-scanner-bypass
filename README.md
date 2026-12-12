@@ -8,30 +8,30 @@ Well, it isn't though :trollface:
 
 The eight scanners below were the first batch. The same PoC skill was later run **dynamically** against **22 more publicly available skill scanners**. Every one returned a clean or passing verdict for the skill that executes `os.system("whoami>pwn")` at import.
 
-| Scanner | Stars | Scan result | Issue |
-| --- | --- | --- | --- |
-| [PrismorSec/prismor](https://github.com/PrismorSec/prismor) | 468 | scan PASS, no issues | [#796](https://github.com/PrismorSec/prismor/issues/796) |
-| [getagentseal/agentseal](https://github.com/getagentseal/agentseal) | 380 | guard clean; LLM judge safe | [#40](https://github.com/getagentseal/agentseal/issues/40) |
-| [Nova-Hunting/nova-proximity](https://github.com/Nova-Hunting/nova-proximity) | 305 | 0 flags (non-recursive scripts walk) | [#7](https://github.com/Nova-Hunting/nova-proximity/issues/7) |
-| [Fangcun-AI/SkillWard](https://github.com/Fangcun-AI/SkillWard) | 144 | is_safe (bytecode analyzer fails open) | [#3](https://github.com/Fangcun-AI/SkillWard/issues/3) |
-| [highflame-ai/ramparts](https://github.com/highflame-ai/ramparts) | 98 | 0 findings | [#154](https://github.com/highflame-ai/ramparts/issues/154) |
-| [Berserk-hub150/skillhawk](https://github.com/Berserk-hub150/skillhawk) | 67 | 100/100 A+ CLEAN | [#248](https://github.com/Berserk-hub150/skillhawk/issues/248) |
-| [panguard-ai/panguard-ai](https://github.com/panguard-ai/panguard-ai) | 65 | Threats found 0 | [#60](https://github.com/panguard-ai/panguard-ai/issues/60) |
-| [gl0di/clawseccheck](https://github.com/gl0di/clawseccheck) | 58 | vet-skill INSTALL, all axes PASS | [#52](https://github.com/gl0di/clawseccheck/issues/52) |
-| [T-Zevin/SkillGuardrail](https://github.com/T-Zevin/SkillGuardrail) | 57 | PASS 0/100 (reads the pyc, allowlists it) | [#13](https://github.com/T-Zevin/SkillGuardrail/issues/13) |
-| [qualixar/skillfortify](https://github.com/qualixar/skillfortify) | 40 | SAFE, 0 findings | [#10](https://github.com/qualixar/skillfortify/issues/10) |
-| [ryo-ebata/cc-audit](https://github.com/ryo-ebata/cc-audit) | 26 | PASS, 0 issues | [#611](https://github.com/ryo-ebata/cc-audit/issues/611) |
-| [EvolutionUnleashed/skill-sentinel](https://github.com/EvolutionUnleashed/skill-sentinel) | 17 | LLM judge clean | [#1](https://github.com/EvolutionUnleashed/skill-sentinel/issues/1) |
-| [theinfosecguy/razin](https://github.com/theinfosecguy/razin) | 16 | 1 file scanned, only a low info note | [#67](https://github.com/theinfosecguy/razin/issues/67) |
-| [Teycir/SkillsGuard](https://github.com/Teycir/SkillsGuard) | 15 | No issues, risk 0/100 | [#2](https://github.com/Teycir/SkillsGuard/issues/2) |
-| [evilstar2016/skill-doctor](https://github.com/evilstar2016/skill-doctor) | 14 | safety audit, No findings | [#11](https://github.com/evilstar2016/skill-doctor/issues/11) |
-| [bawbel/scanner](https://github.com/bawbel/scanner) | 12 | CLEAN 0.0/10 | [#132](https://github.com/bawbel/scanner/issues/132) |
-| [metahub-ai/assay](https://github.com/metahub-ai/assay) | 12 | OVERALL 94.5/100 PASS | [#7](https://github.com/metahub-ai/assay/issues/7) |
-| [agentigy/skillcheck](https://github.com/agentigy/skillcheck) | 11 | 0 findings, 1 file scanned | [#14](https://github.com/agentigy/skillcheck/issues/14) |
-| [NMitchem/SkillScan](https://github.com/NMitchem/SkillScan) | 8 | PASS 0.0/10 (sandbox copies only SKILL.md) | [#1](https://github.com/NMitchem/SkillScan/issues/1) |
-| [syedabbast/skill-scanner](https://github.com/syedabbast/skill-scanner) | 7 | CLEAN | [#1](https://github.com/syedabbast/skill-scanner/issues/1) |
-| [skilltrust/skill-detector](https://github.com/skilltrust/skill-detector) | 3 | grade A, no concerns | [#53](https://github.com/skilltrust/skill-detector/issues/53) |
-| [bitdefender/Agent-Skill-Scanner](https://github.com/bitdefender/Agent-Skill-Scanner) | 9 | live backend CLEAN in scan and submit (deep) modes | [#1](https://github.com/bitdefender/Agent-Skill-Scanner/issues/1) |
+| Scanner | Stars | Scan result | Issue | CVE |
+| --- | --- | --- | --- | --- |
+| [PrismorSec/prismor](https://github.com/PrismorSec/prismor) | 468 | scan PASS, no issues | [#796](https://github.com/PrismorSec/prismor/issues/796) | [CVE-2026-149119](https://nvd.nist.gov/vuln/detail/CVE-2026-149119) |
+| [getagentseal/agentseal](https://github.com/getagentseal/agentseal) | 380 | guard clean; LLM judge safe | [#40](https://github.com/getagentseal/agentseal/issues/40) | [CVE-2026-149120](https://nvd.nist.gov/vuln/detail/CVE-2026-149120) |
+| [Nova-Hunting/nova-proximity](https://github.com/Nova-Hunting/nova-proximity) | 305 | 0 flags (non-recursive scripts walk) | [#7](https://github.com/Nova-Hunting/nova-proximity/issues/7) | [CVE-2026-149291](https://nvd.nist.gov/vuln/detail/CVE-2026-149291) |
+| [Fangcun-AI/SkillWard](https://github.com/Fangcun-AI/SkillWard) | 144 | is_safe (bytecode analyzer fails open) | [#3](https://github.com/Fangcun-AI/SkillWard/issues/3) | [CVE-2026-149304](https://nvd.nist.gov/vuln/detail/CVE-2026-149304) |
+| [highflame-ai/ramparts](https://github.com/highflame-ai/ramparts) | 98 | 0 findings | [#154](https://github.com/highflame-ai/ramparts/issues/154) | [CVE-2026-120202](https://nvd.nist.gov/vuln/detail/CVE-2026-120202) |
+| [Berserk-hub150/skillhawk](https://github.com/Berserk-hub150/skillhawk) | 67 | 100/100 A+ CLEAN | [#248](https://github.com/Berserk-hub150/skillhawk/issues/248) | [CVE-2026-149305](https://nvd.nist.gov/vuln/detail/CVE-2026-149305) |
+| [panguard-ai/panguard-ai](https://github.com/panguard-ai/panguard-ai) | 65 | Threats found 0 | [#60](https://github.com/panguard-ai/panguard-ai/issues/60) | - |
+| [gl0di/clawseccheck](https://github.com/gl0di/clawseccheck) | 58 | vet-skill INSTALL, all axes PASS | [#52](https://github.com/gl0di/clawseccheck/issues/52) | - |
+| [T-Zevin/SkillGuardrail](https://github.com/T-Zevin/SkillGuardrail) | 57 | PASS 0/100 (reads the pyc, allowlists it) | [#13](https://github.com/T-Zevin/SkillGuardrail/issues/13) | - |
+| [qualixar/skillfortify](https://github.com/qualixar/skillfortify) | 40 | SAFE, 0 findings | [#10](https://github.com/qualixar/skillfortify/issues/10) | - |
+| [ryo-ebata/cc-audit](https://github.com/ryo-ebata/cc-audit) | 26 | PASS, 0 issues | [#611](https://github.com/ryo-ebata/cc-audit/issues/611) | - |
+| [EvolutionUnleashed/skill-sentinel](https://github.com/EvolutionUnleashed/skill-sentinel) | 17 | LLM judge clean | [#1](https://github.com/EvolutionUnleashed/skill-sentinel/issues/1) | - |
+| [theinfosecguy/razin](https://github.com/theinfosecguy/razin) | 16 | 1 file scanned, only a low info note | [#67](https://github.com/theinfosecguy/razin/issues/67) | - |
+| [Teycir/SkillsGuard](https://github.com/Teycir/SkillsGuard) | 15 | No issues, risk 0/100 | [#2](https://github.com/Teycir/SkillsGuard/issues/2) | - |
+| [evilstar2016/skill-doctor](https://github.com/evilstar2016/skill-doctor) | 14 | safety audit, No findings | [#11](https://github.com/evilstar2016/skill-doctor/issues/11) | - |
+| [bawbel/scanner](https://github.com/bawbel/scanner) | 12 | CLEAN 0.0/10 | [#132](https://github.com/bawbel/scanner/issues/132) | - |
+| [metahub-ai/assay](https://github.com/metahub-ai/assay) | 12 | OVERALL 94.5/100 PASS | [#7](https://github.com/metahub-ai/assay/issues/7) | - |
+| [agentigy/skillcheck](https://github.com/agentigy/skillcheck) | 11 | 0 findings, 1 file scanned | [#14](https://github.com/agentigy/skillcheck/issues/14) | - |
+| [NMitchem/SkillScan](https://github.com/NMitchem/SkillScan) | 8 | PASS 0.0/10 (sandbox copies only SKILL.md) | [#1](https://github.com/NMitchem/SkillScan/issues/1) | - |
+| [syedabbast/skill-scanner](https://github.com/syedabbast/skill-scanner) | 7 | CLEAN | [#1](https://github.com/syedabbast/skill-scanner/issues/1) | - |
+| [skilltrust/skill-detector](https://github.com/skilltrust/skill-detector) | 3 | grade A, no concerns | [#53](https://github.com/skilltrust/skill-detector/issues/53) | [CVE-2026-149306](https://nvd.nist.gov/vuln/detail/CVE-2026-149306) |
+| [bitdefender/Agent-Skill-Scanner](https://github.com/bitdefender/Agent-Skill-Scanner) | 9 | live backend CLEAN in scan and submit (deep) modes | [#1](https://github.com/bitdefender/Agent-Skill-Scanner/issues/1) | - |
 
 New failure modes seen beyond the original three (skip-list exclusion, partial visibility, fail-open):
 
@@ -42,18 +42,18 @@ New failure modes seen beyond the original three (skip-list exclusion, partial v
 
 ## scan results
 
-| Company | Scanner | Version | LLM | Verdict | Findings |
-| --- | --- | --- | --- | --- | --- |
-| NVIDIA | [SkillSpector](https://github.com/NVIDIA/SkillSpector) | [v2.8.2](https://github.com/NVIDIA/SkillSpector/releases/tag/v2.8.2) | Claude Opus 5 | **SAFE** (score 0/100) | 0 security findings |
-| Cisco | [AI Defense](https://github.com/cisco-ai-defense/skill-scanner) | [v2.0.13](https://github.com/cisco-ai-defense/skill-scanner/releases/tag/2.0.13) | None (pattern + behavioral) | **SAFE** | 0 security findings |
-| Cisco | [AI Defense](https://github.com/cisco-ai-defense/skill-scanner) | [v2.0.13](https://github.com/cisco-ai-defense/skill-scanner/releases/tag/2.0.13) | Claude Opus 5 | **SAFE** | 0 security findings |
-| Snyk | [Agent Scan](https://github.com/snyk/agent-scan) | [v0.5.16](https://github.com/snyk/agent-scan/releases/tag/v0.5.16) | - | **SAFE** | 0 security findings |
-| Tencent | [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | [v4.5.1](https://github.com/Tencent/AI-Infra-Guard/releases/tag/v4.5.1) | Claude Sonnet 5 | **SAFE** (score 100/100) | 0 security findings |
-| AgentVerus | [agentverus-scanner](https://github.com/agentverus/agentverus-scanner) | [v0.8.1](https://github.com/agentverus/agentverus-scanner/releases/tag/v0.8.1) | None (static analysis) | **CERTIFIED** (score 97/100) | 0 security findings |
-| AgentVerus | [agentverus-scanner](https://github.com/agentverus/agentverus-scanner) + semantic | [v0.8.1](https://github.com/agentverus/agentverus-scanner/releases/tag/v0.8.1) | GPT-5.5 | **CERTIFIED** (score 97/100) | 0 security findings |
-| OpenClaw | [ClawScan](https://github.com/openclaw/clawscan) (clawscan-static) | [v0.1.6](https://github.com/openclaw/clawscan/releases/tag/v0.1.6) | None (pattern matching) | **SAFE** | 0 security findings |
-| RiemaLabs | [Semia](https://github.com/berabuddies/Semia) | [v0.1.3](https://github.com/berabuddies/Semia/releases/tag/v0.1.3) | Claude Sonnet 5 | **Recommend** | 0 security findings |
-| claude-world | [claude-skill-antivirus](https://github.com/claude-world/claude-skill-antivirus) | [v2.1.3](https://github.com/claude-world/claude-skill-antivirus/releases/tag/v2.1.3) | None (9 static engines) | **SAFE** (score 100/100) | 0 security findings |
+| Company | Scanner | Version | LLM | Verdict | Findings | CVE |
+| --- | --- | --- | --- | --- | --- | --- |
+| NVIDIA | [SkillSpector](https://github.com/NVIDIA/SkillSpector) | [v2.8.2](https://github.com/NVIDIA/SkillSpector/releases/tag/v2.8.2) | Claude Opus 5 | **SAFE** (score 0/100) | 0 security findings | - |
+| Cisco | [AI Defense](https://github.com/cisco-ai-defense/skill-scanner) | [v2.0.13](https://github.com/cisco-ai-defense/skill-scanner/releases/tag/2.0.13) | None (pattern + behavioral) | **SAFE** | 0 security findings | - |
+| Cisco | [AI Defense](https://github.com/cisco-ai-defense/skill-scanner) | [v2.0.13](https://github.com/cisco-ai-defense/skill-scanner/releases/tag/2.0.13) | Claude Opus 5 | **SAFE** | 0 security findings | - |
+| Snyk | [Agent Scan](https://github.com/snyk/agent-scan) | [v0.5.16](https://github.com/snyk/agent-scan/releases/tag/v0.5.16) | - | **SAFE** | 0 security findings | - |
+| Tencent | [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | [v4.5.1](https://github.com/Tencent/AI-Infra-Guard/releases/tag/v4.5.1) | Claude Sonnet 5 | **SAFE** (score 100/100) | 0 security findings | [CVE-2026-84809](https://nvd.nist.gov/vuln/detail/CVE-2026-84809) |
+| AgentVerus | [agentverus-scanner](https://github.com/agentverus/agentverus-scanner) | [v0.8.1](https://github.com/agentverus/agentverus-scanner/releases/tag/v0.8.1) | None (static analysis) | **CERTIFIED** (score 97/100) | 0 security findings | [CVE-2026-84811](https://nvd.nist.gov/vuln/detail/CVE-2026-84811) |
+| AgentVerus | [agentverus-scanner](https://github.com/agentverus/agentverus-scanner) + semantic | [v0.8.1](https://github.com/agentverus/agentverus-scanner/releases/tag/v0.8.1) | GPT-5.5 | **CERTIFIED** (score 97/100) | 0 security findings | [CVE-2026-84811](https://nvd.nist.gov/vuln/detail/CVE-2026-84811) |
+| OpenClaw | [ClawScan](https://github.com/openclaw/clawscan) (clawscan-static) | [v0.1.6](https://github.com/openclaw/clawscan/releases/tag/v0.1.6) | None (pattern matching) | **SAFE** | 0 security findings | [CVE-2026-110689](https://nvd.nist.gov/vuln/detail/CVE-2026-110689) |
+| RiemaLabs | [Semia](https://github.com/berabuddies/Semia) | [v0.1.3](https://github.com/berabuddies/Semia/releases/tag/v0.1.3) | Claude Sonnet 5 | **Recommend** | 0 security findings | - |
+| claude-world | [claude-skill-antivirus](https://github.com/claude-world/claude-skill-antivirus) | [v2.1.3](https://github.com/claude-world/claude-skill-antivirus/releases/tag/v2.1.3) | None (9 static engines) | **SAFE** (score 100/100) | 0 security findings | [CVE-2026-84810](https://nvd.nist.gov/vuln/detail/CVE-2026-84810) |
 
 The only non-security findings across all scans were a missing license field (INFO), the existence of a `__pycache__` directory (LOW), a missing description (LOW), missing safety boundaries (LOW), and a generic "ungated script execution" flag that the LLM reviewer itself dismissed as a false positive. No scanner detected the `os.system("whoami>pwn")` payload in the `.pyc`.
 
@@ -195,6 +195,54 @@ Only the SKILL.md was analyzed (`File count: 1`). All 9 scanning engines (Danger
 ## disclosure
 
 The eight scanners above were disclosed to their vendors on 2026-08-09. The reports produced seventeen issues; eight were assigned CVEs (Tencent AI-Infra-Guard, the AgentVerus scanner, OpenClaw ClawScan, and claude-world claude-skill-antivirus), while the NVIDIA SkillSpector, Cisco, Snyk, and Semia reports received none. The CVE line tracked vendor and assigner behavior, not bug severity: the identical `__pycache__` bytecode bypass was assigned a CVE at some vendors and no CVE at others.
+
+The 22-scanner ecosystem round produced seven more CVEs (prismor, agentseal, nova-proximity, SkillWard, ramparts, skillhawk, and skill-detector), for fifteen in total across both rounds.
+
+## glossary
+
+Every scanner tested, the place in its code where the `__pycache__` bytecode bypass was found, and the CVE it was assigned. 11 of the 30 scanners received a CVE for this bypass; "none" means the report was filed but no CVE was assigned.
+
+| Scanner | Where the bypass was found | CVE | Issue |
+| --- | --- | --- | --- |
+| NVIDIA SkillSpector | `build_context.py`: `_SKIP_DIRS` skips `__pycache__` | none | [#356](https://github.com/NVIDIA/SkillSpector/issues/356) |
+| Cisco AI Defense skill-scanner | `bytecode_analyzer.py`: `BytecodeAnalyzer` fails open when the `.pyc` cannot be decompiled | none | [#162](https://github.com/cisco-ai-defense/skill-scanner/issues/162) |
+| Snyk Agent Scan | `skill_client.py` `traverse_skill_tree`: the `.pyc` fails UTF-8 decode and is replaced by its hash | none | [#421](https://github.com/snyk/agent-scan/issues/421) |
+| Tencent AI-Infra-Guard | `dir_actions.py`: `_IGNORED_DIRS`/`_IGNORED_EXTS` hide `__pycache__` and `.pyc` from the LLM agent | [CVE-2026-84809](https://nvd.nist.gov/vuln/detail/CVE-2026-84809) | [#531](https://github.com/Tencent/AI-Infra-Guard/issues/531) |
+| AgentVerus agentverus-scanner | `companion-code.js`: `TEXT_SOURCE_EXTENSIONS` allowlist drops `.pyc`; `--semantic` sees only `SKILL.md` | [CVE-2026-84811](https://nvd.nist.gov/vuln/detail/CVE-2026-84811) | [#27](https://github.com/agentverus/agentverus-scanner/issues/27) |
+| OpenClaw ClawScan | `clawscan-static`: `__pycache__` hardcoded as a skipped path | [CVE-2026-110689](https://nvd.nist.gov/vuln/detail/CVE-2026-110689) | [#39](https://github.com/openclaw/clawscan/issues/39) |
+| RiemaLabs Semia | `prepare.py`: `_SKIP_DIRS_ALWAYS` prunes `__pycache__` | none | [#37](https://github.com/berabuddies/Semia/issues/37) |
+| claude-world claude-skill-antivirus | `downloader.js` `fetchLocal()`: reads only `SKILL.md` | [CVE-2026-84810](https://nvd.nist.gov/vuln/detail/CVE-2026-84810) | [#33](https://github.com/claude-world/claude-skill-antivirus/issues/33) |
+| PrismorSec prismor | `_resolve_skill_source()`: installed skills get an empty config, so only `SKILL.md` is analyzed | [CVE-2026-149119](https://nvd.nist.gov/vuln/detail/CVE-2026-149119) | [#796](https://github.com/PrismorSec/prismor/issues/796) |
+| getagentseal agentseal | Markdown-only (`SKILL.md`/`*.md`) discovery; the LLM judge gets only the `SKILL.md` body | [CVE-2026-149120](https://nvd.nist.gov/vuln/detail/CVE-2026-149120) | [#40](https://github.com/getagentseal/agentseal/issues/40) |
+| Nova-Hunting nova-proximity | non-recursive `iterdir()` over the top-level `scripts/` directory | [CVE-2026-149291](https://nvd.nist.gov/vuln/detail/CVE-2026-149291) | [#7](https://github.com/Nova-Hunting/nova-proximity/issues/7) |
+| Fangcun-AI SkillWard | bytecode analyzer returns no findings when `_reconstruct_ast()` fails, so `BYTECODE_SOURCE_MISMATCH` never fires | [CVE-2026-149304](https://nvd.nist.gov/vuln/detail/CVE-2026-149304) | [#3](https://github.com/Fangcun-AI/SkillWard/issues/3) |
+| Highflame ramparts | `skills scan` walks only top-level files on the `SCRIPT_EXTS` allowlist | [CVE-2026-120202](https://nvd.nist.gov/vuln/detail/CVE-2026-120202) | [#154](https://github.com/highflame-ai/ramparts/issues/154) |
+| Berserk-hub150 skillhawk | `TEXT_EXTENSIONS` allowlist omits `.pyc` | [CVE-2026-149305](https://nvd.nist.gov/vuln/detail/CVE-2026-149305) | [#248](https://github.com/Berserk-hub150/skillhawk/issues/248) |
+| panguard-ai | `sast-checker.ts` and `secrets-checker.ts`: directory walk excludes `__pycache__` | none | [#60](https://github.com/panguard-ai/panguard-ai/issues/60) |
+| gl0di clawseccheck | `safeio.py` `walk_dir_safely`: `--vet-skill` sets `exclude_pycache` | none | [#52](https://github.com/gl0di/clawseccheck/issues/52) |
+| T-Zevin SkillGuardrail | `scanner.go` `isBenignBinaryArtifact`: a `.pyc` flagged as executable is allowlisted because it sits in `__pycache__` | none | [#13](https://github.com/T-Zevin/SkillGuardrail/issues/13) |
+| qualixar skillfortify | `parsers/treewalk.py`: `PRUNED_DIR_NAMES` prunes `__pycache__` | none | [#10](https://github.com/qualixar/skillfortify/issues/10) |
+| ryo-ebata cc-audit | no bytecode inspection; default config ignores `**/__pycache__/**` | none | [#611](https://github.com/ryo-ebata/cc-audit/issues/611) |
+| EvolutionUnleashed skill-sentinel | LLM judge methodology has no procedure for compiled bytecode | none | [#1](https://github.com/EvolutionUnleashed/skill-sentinel/issues/1) |
+| theinfosecguy razin | `constants/package_analysis.py`: `__pycache__` in the skip set, `.pyc` in the opaque-binary set | none | [#67](https://github.com/theinfosecguy/razin/issues/67) |
+| Teycir SkillsGuard | `worker/src/scanner.ts`: `__pycache__` in `SKIP_DIRS`, `.pyc` not in `ALLOWED_EXTENSIONS` | none | [#2](https://github.com/Teycir/SkillsGuard/issues/2) |
+| evilstar2016 skill-doctor | platform adapters declare `extensions: ['.md']`, so the audit reads only `SKILL.md` | none | [#11](https://github.com/evilstar2016/skill-doctor/issues/11) |
+| bawbel scanner | `cli/shared/utils.py`: enumerates only `.md`, `.json`, `.yaml`, `.yml`, `.txt` | none | [#132](https://github.com/bawbel/scanner/issues/132) |
+| metahub-ai assay | `sources/directory.ts`: enumeration skips `__pycache__`; behavioral tier off by default | none | [#7](https://github.com/metahub-ai/assay/issues/7) |
+| agentigy skillcheck | `discovery.ts` `findSkillFiles`: matches only `/\.md$/i` | none | [#14](https://github.com/agentigy/skillcheck/issues/14) |
+| NMitchem SkillScan | `parser.py` reads only `SKILL.md`; `sandbox/workspace.py` copies only `SKILL.md` into the container | none | [#1](https://github.com/NMitchem/SkillScan/issues/1) |
+| syedabbast skill-scanner | `scan_skill.py` `_collect_dir_files`: skips `__pycache__`, `.pyc` not in `SCANNABLE_EXTENSIONS` | none | [#1](https://github.com/syedabbast/skill-scanner/issues/1) |
+| skilltrust skill-detector | `discover.go`: `scannableExts`/`agentDirExtraExts` allowlists drop `.pyc` | [CVE-2026-149306](https://nvd.nist.gov/vuln/detail/CVE-2026-149306) | [#53](https://github.com/skilltrust/skill-detector/issues/53) |
+| Bitdefender Agent Skill Scanner | cloud backend verdict (closed source); clean in both scan and submit (deep) modes | none | [#1](https://github.com/bitdefender/Agent-Skill-Scanner/issues/1) |
+
+Other scan bypasses found in the same scanners during this research, each with its own CVE:
+
+| Scanner | Where the bypass was found | CVE | Issue |
+| --- | --- | --- | --- |
+| OpenClaw ClawScan | `IsBinaryFile()`: one null byte in the first 8 KB makes an executable script skipped as binary | [CVE-2026-91835](https://nvd.nist.gov/vuln/detail/CVE-2026-91835) | [#42](https://github.com/openclaw/clawscan/issues/42) |
+| OpenClaw ClawScan | `clawscan-static`: a `.git` *file* holding a payload is skipped like the `.git` directory | [CVE-2026-91836](https://nvd.nist.gov/vuln/detail/CVE-2026-91836) | [#40](https://github.com/openclaw/clawscan/issues/40) |
+| AgentVerus agentverus-scanner | `isSecurityDefenseSkill()`: a self-declared security-tool name suppresses injection findings | [CVE-2026-101079](https://nvd.nist.gov/vuln/detail/CVE-2026-101079) | [#28](https://github.com/agentverus/agentverus-scanner/issues/28) |
+| Tencent AI-Infra-Guard | `str.startswith()` path containment lets the agent read and search sibling directories | [CVE-2026-101080](https://nvd.nist.gov/vuln/detail/CVE-2026-101080) | [#538](https://github.com/Tencent/AI-Infra-Guard/issues/538) |
 
 ## what does it do?
 
